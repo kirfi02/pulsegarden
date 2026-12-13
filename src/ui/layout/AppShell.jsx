@@ -1,4 +1,5 @@
-import Sidebar, { Icon } from './Sidebar.jsx'
+import Sidebar from './Sidebar.jsx'
+import Icon from '../components/Icon.jsx'
 
 export default function AppShell({ activeView, onNavigate, overlay, children }) {
   return <main className="app-shell">
