@@ -1,0 +1,33 @@
+.nav-link:focus-visible,.brand:focus-visible,.sensing-mini:focus-visible,button:focus-visible{outline:2px solid #66f2a1;outline-offset:3px}
+.section-view{min-height:calc(100vh - 87px);padding:36px 0 40px;animation:rise-in .4s both}
+.back-home{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(130,190,145,.22);border-radius:22px;padding:9px 14px;background:#10291f;color:#c1d8c7;font-size:11px;cursor:pointer;transition:background .2s,border-color .2s}
+.back-home span{font-size:16px;color:#70e99b}.back-home:hover{background:#173b29;border-color:#65de8c77}
+.section-kicker{display:flex;align-items:center;gap:9px;margin-top:57px;color:#9eb69f;font-size:9px;letter-spacing:1.8px;font-weight:700}
+.section-kicker span{width:7px;height:7px;border-radius:50%;background:#78ec76;box-shadow:0 0 12px #8fff80}
+.section-view>h1{font-family:Manrope,sans-serif;color:#eff8ef;font-size:clamp(34px,4vw,50px);font-weight:600;letter-spacing:-1.8px;margin:14px 0 12px}
+.section-intro{max-width:650px;margin:0;color:#a9bdb0;font-size:13px;line-height:1.8}
+.destination-card{position:relative;max-width:760px;min-height:205px;margin-top:30px;padding:28px;border:1px solid rgba(133,188,148,.2);border-radius:18px;background:linear-gradient(145deg,rgba(15,40,29,.96),rgba(6,24,18,.98));box-shadow:0 15px 36px #0003;overflow:hidden}
+.destination-card h2{font-family:Manrope,sans-serif;font-size:19px;color:#eff7ed;margin:7px 0 9px}
+.destination-card p{font-size:11px;line-height:1.7;color:#a9bdb0;margin:0;max-width:470px}
+.destination-card .panel-overline{font-size:8px;letter-spacing:1.6px}
+.sensing-destination{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start}
+.destination-icon,.about-mark{width:45px;height:45px;border-radius:14px;display:grid;place-items:center;color:#68e9a0;background:#16422e}
+.sensing-destination>div:nth-child(2)>p strong{color:#e7efdf}
+.sensing-destination .destination-note{font-size:9px;color:#7e9a87;margin-top:7px}
+.sensing-destination>.outline-button{grid-column:2;justify-self:start;margin-top:3px}
+.destination-garden{min-height:315px;padding:0;display:grid;grid-template-columns:1.1fr .9fr}
+.destination-garden .garden-art{position:relative;inset:auto;height:100%;min-height:315px}
+.destination-copy{position:relative;z-index:2;align-self:center;padding:27px}
+.destination-copy p{font-size:10px}.garden-open-control{margin-top:19px;max-width:240px}
+.settings-destination{padding:13px 25px 21px}
+.settings-row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 0;border-bottom:1px solid rgba(124,174,137,.14)}
+.settings-row strong,.settings-row span{display:block}.settings-row strong{font-size:12px;color:#e6f0e6;font-weight:600}
+.settings-row div span{font-size:10px;color:#91a998;margin-top:5px;line-height:1.5}
+.settings-row .setting-state{color:#a2bc98;border:1px solid #769d5c4f;border-radius:14px;padding:6px 9px;font-size:7px;letter-spacing:1px;white-space:nowrap}
+.settings-destination>.outline-button{margin-top:16px}
+.about-destination{display:flex;align-items:flex-start;gap:19px}.about-destination p{max-width:490px}
+.about-mark{width:54px;height:54px;flex:none}
+.wave-placeholder{background:linear-gradient(90deg,rgba(36,125,72,.14),transparent);border-radius:9px}
+.wave-placeholder:after{content:'No readings to display';position:absolute;inset:0;display:grid;place-items:center;color:#71907b;font-size:9px;letter-spacing:.3px}
+.modal-close:focus-visible,.modal-primary:focus-visible{outline:2px solid #a0f7c8;outline-offset:4px}
+@media(max-width:760px){.section-view{padding-top:22px}.section-kicker{margin-top:39px}.section-view>h1{font-size:34px}.section-intro{font-size:12px}.destination-card{margin-top:22px;padding:20px}.destination-garden{padding:0;grid-template-columns:1fr}.destination-garden .garden-art{height:165px;min-height:165px}.destination-copy{padding:21px}.sensing-destination{grid-template-columns:42px minmax(0,1fr);gap:11px}.sensing-destination .destination-icon{width:40px;height:40px}.sensing-destination>.outline-button{grid-column:1/-1}.settings-destination{padding:9px 17px 18px}.about-destination{gap:13px}.about-mark{width:43px;height:43px}.settings-row{gap:10px}.settings-row div span{max-width:210px}}
